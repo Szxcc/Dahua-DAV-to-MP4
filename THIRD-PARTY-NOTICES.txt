@@ -1,0 +1,39 @@
+THIRD-PARTY NOTICES
+===================
+
+Dahua DAV to MP4
+Developed by NM.Alpha
+
+This application uses the following third-party software:
+
+1. FFmpeg
+-----------
+Version: 9.1
+Build: Gyan.dev Essentials Build
+License: GNU General Public License v3
+Website: https://ffmpeg.org/
+Build information: licenses/FFmpeg-build-info.txt
+GPL license: licenses/GPL-3.0.txt
+
+FFmpeg source:
+https://github.com/FFmpeg/FFmpeg/commit/74e4393595
+
+This FFmpeg build includes additional libraries, including:
+- x264
+- x265
+
+Their version information is included in FFmpeg-build-info.txt.
+
+2. Qt for Python (PySide6)
+--------------------------
+Version: 6.12.1
+License options: LGPLv3, GPLv3, or commercial license.
+Website: https://doc.qt.io/qtforpython-6/
+
+3. PyInstaller
+--------------
+Version: 5.9.0
+Website: https://pyinstaller.org/
+
+Each third-party component remains subject to its own license terms.
+The application developer does not claim ownership of these components.
