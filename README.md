@@ -48,3 +48,12 @@ This application uses third-party components, including FFmpeg and Qt for Python
 ## Developer
 
 **NM.Alpha**
+
+## User Guide
+
+### English Guide
+![English User Guide](guide-en.png)
+
+### راهنمای فارسی
+![راهنمای فارسی برنامه](guide-fa.png)
+
